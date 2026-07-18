@@ -1,0 +1,16 @@
+.vscode/
+.env
+.DS_Store
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.idea/
+*.pyc
+
+# Dataset contents
+data/labeled/audio/*
+!data/labeled/audio/.gitkeep
+data/labeled/chordlab/*
+!data/labeled/chordlab/.gitkeep
+data/unlabeled/*
+!data/unlabeled/.gitkeep
